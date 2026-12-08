@@ -1,4 +1,6 @@
-# Upgrade PRs that fix the code. **Not just the version.**
+# Automatic Upgrade System
+
+<h4>Upgrade PRs that fix the code. Not just the version.</h4>
 
 Every library release ships its own migration. Every consumer gets **one PR** with the version bump *and* the code changes, ready to review the moment it opens.
 
