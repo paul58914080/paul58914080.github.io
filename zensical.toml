@@ -11,47 +11,52 @@ nav = [
     { "Home" = "index.md" },
     { "Craft" = [
         { "API Design" = "pages/craft/api-first/index.md" },
-        { "Hexagonal architecture" = "pages/craft/hexagonal-architecture/index.md" },
+        { "Hexagonal Architecture" = "pages/craft/hexagonal-architecture/index.md" },
         { "Observability" = "pages/craft/observability/index.md" }
     ] },
-    { "Data" = [
-        { "Introduction" = "pages/data/introduction/index.md" },
-        { "Generation" = "pages/data/generation/index.md" }
+    { "Engineering" = [
+        { "Upgrades" = "pages/engineering/upgrades/index.md" }
     ] },
-    { "AI" = [
-        { "Github Copilot" = "pages/ai/github-copilot/index.md" }
-    ] },
-    { "Frontend" = [
-        { "Scaffold angular" = "pages/frontend/scaffold-angular/index.md" },
-        { "Testing angular" = "pages/frontend/testing-angular/index.md" },
-        { "RxJS" = "pages/frontend/rxjs/index.md" },
-        { "Micro frontend" = "pages/frontend/micro-frontend/index.md" }
-    ] },
-    { "Backend" = [
-        { "Scaffold hexagon spring-boot" = "pages/backend/scaffold-hexagon-spring-boot/index.md" }
+    { "Stack" = [
+        { "Frontend" = [
+            { "Scaffold Angular" = "pages/frontend/scaffold-angular/index.md" },
+#            { "Testing Angular" = "pages/frontend/testing-angular/index.md" },
+#            { "RxJS" = "pages/frontend/rxjs/index.md" },
+#            { "Micro Frontend" = "pages/frontend/micro-frontend/index.md" }
+        ] },
+        { "Backend" = [
+            { "Scaffold Hexagon Spring Boot" = "pages/backend/scaffold-hexagon-spring-boot/index.md" }
+        ] },
+        { "Data" = [
+            { "Introduction" = "pages/data/introduction/index.md" },
+            { "Generation" = "pages/data/generation/index.md" }
+        ] },
+        { "AI" = [
+            { "GitHub Copilot" = "pages/ai/github-copilot/index.md" }
+        ] }
     ] },
     { "DevOps" = [
         { "Docker" = "pages/devops/docker/index.md" },
-        { "Distroless images" = "pages/devops/distroless-images/index.md" },
-        { "Github actions" = "pages/devops/github-actions/index.md" },
-        { "Maven central publish" = "pages/devops/maven-central-publish/index.md" }
+        { "Distroless Images" = "pages/devops/distroless-images/index.md" },
+#        { "GitHub Actions" = "pages/devops/github-actions/index.md" },
+        { "Maven Central Publish" = "pages/devops/maven-central-publish/index.md" }
     ] },
-    { "Mac" = [
-        { "Homebrew" = "pages/mac/homebrew/index.md" },
-        { "Quick Actions" = "pages/mac/quick-actions/index.md" }
-    ] },
-    { "Tools" = [
-        { "Git" = "pages/tools/git/index.md" },
-        { "SDKMAN" = "pages/tools/sdkman/index.md" },
-        { "JDK" = "pages/tools/jdk/index.md" },
-        { "Maven" = "pages/tools/maven/index.md" },
-        { "Gradle" = "pages/tools/gradle/index.md" },
-        { "Node" = "pages/tools/node/index.md" },
-        { "Yarn" = "pages/tools/yarn/index.md" }
-    ] },
-    { "Tips & Tricks" = [
-        { "Beautify terminals" = "pages/tips-and-tricks/beautify-terminal/index.md" },
-        { "IntelliJ" = "pages/tips-and-tricks/intellij/index.md" }
+    { "Setup" = [
+        { "Mac" = [
+            { "Homebrew" = "pages/mac/homebrew/index.md" },
+            { "Quick Actions" = "pages/mac/quick-actions/index.md" },
+            { "Beautify Terminal" = "pages/tips-and-tricks/beautify-terminal/index.md" }
+        ] },
+        { "Tools" = [
+            { "Git" = "pages/tools/git/index.md" },
+            { "SDKMAN" = "pages/tools/sdkman/index.md" },
+            { "JDK" = "pages/tools/jdk/index.md" },
+            { "Maven" = "pages/tools/maven/index.md" },
+            { "Gradle" = "pages/tools/gradle/index.md" },
+            { "Node" = "pages/tools/node/index.md" },
+            { "Yarn" = "pages/tools/yarn/index.md" },
+            { "IntelliJ" = "pages/tips-and-tricks/intellij/index.md" }
+        ] }
     ] }
 ]
 
